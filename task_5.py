@@ -1,3 +1,4 @@
+
 class Results:
     def __init__(self, victories, draws, losses):
         self.victories = victories
